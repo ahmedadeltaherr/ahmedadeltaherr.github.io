@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://gc.zgo.at; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src data: https: blob:; media-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com https://ahmedadeltaherr.goatcounter.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://gc.zgo.at/count.v5.js; script-src-attr 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src data: https: blob:; media-src 'self' data: blob:; connect-src https://script.google.com https://script.googleusercontent.com https://ahmedadeltaherr.goatcounter.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>أحمد عادل طاهر</title>
 <meta name="description" content="أحمد عادل طاهر: تيسير، كتابة محتوى، استشارات، ويبينار. أكتر من ٨ سنين في البرامج التعليمية والتنمية المجتمعية.">
@@ -1163,15 +1163,15 @@ addEventListener('keydown',e=>{if(!done&&e.key==='Escape')enter()});
 <form class="req2" id="reqform" novalidate>
 <div class="rstep"><span class="rnum" data-i18n="rn1">١</span><div class="rbody"><h3 data-i18n="rs1">اختار الخدمة</h3><div class="svc-pick2" id="svcpick" role="radiogroup"></div></div></div>
 <div class="rstep"><span class="rnum" data-i18n="rn2">٢</span><div class="rbody"><h3 data-i18n="rs2">بياناتك</h3>
-<div class="rgrid"><label><span><span data-i18n="f_name">اسمك</span> *</span><input id="f-name" autocomplete="name" required></label>
-<label><span><span data-i18n="f_contact">رقم أو إيميل للتواصل</span> *</span><input id="f-contact" autocomplete="email" required></label>
-<label class="full"><span data-i18n="f_org">الجهة أو المبادرة (اختياري)</span><input id="f-org" autocomplete="organization"></label></div></div></div>
+<div class="rgrid"><label><span><span data-i18n="f_name">اسمك</span> *</span><input id="f-name" maxlength="120" autocomplete="name" required></label>
+<label><span><span data-i18n="f_contact">رقم أو إيميل للتواصل</span> *</span><input id="f-contact" maxlength="160" autocomplete="email" required></label>
+<label class="full"><span data-i18n="f_org">الجهة أو المبادرة (اختياري)</span><input id="f-org" maxlength="160" autocomplete="organization"></label></div></div></div>
 <div class="rstep"><span class="rnum" data-i18n="rn3">٣</span><div class="rbody"><h3 data-i18n="rs3">تفاصيل الطلب</h3>
 <div class="rgrid">
 <fieldset class="seg full"><legend data-i18n="f_mode">الشكل</legend><div class="segs"><label><input type="radio" name="fmode" value="0" checked><span data-i18n="m_in">حضوري</span></label><label><input type="radio" name="fmode" value="1"><span data-i18n="m_on">أونلاين</span></label><label><input type="radio" name="fmode" value="2"><span data-i18n="m_any">لسه مش متأكد</span></label></div></fieldset>
 <label><span data-i18n="f_size">عدد المشاركين تقريبًا</span><select id="f-size"><option value="" data-i18n="sz0">مش عارف لسه</option><option data-i18n="sz1">أقل من ١٠</option><option data-i18n="sz2">من ١٠ لـ٢٥</option><option data-i18n="sz3">من ٢٥ لـ٥٠</option><option data-i18n="sz4">أكتر من ٥٠</option></select></label>
-<label><span data-i18n="f_date">الميعاد المقترح (اختياري)</span><input id="f-date" placeholder="مثال: أول ديسمبر" data-i18n-ph="ph_date"></label>
-<label class="full"><span><span data-i18n="f_msg">احكيلي عن الطلب</span> *</span><textarea id="f-msg" placeholder="مثال: محتاجين تيسير ورشة يوم واحد لـ٢٥ شاب عن التخطيط للمشاريع، في القاهرة، أول الشهر الجاي." data-i18n-ph="ph_msg" required></textarea></label>
+<label><span data-i18n="f_date">الميعاد المقترح (اختياري)</span><input id="f-date" maxlength="120" placeholder="مثال: أول ديسمبر" data-i18n-ph="ph_date"></label>
+<label class="full"><span><span data-i18n="f_msg">احكيلي عن الطلب</span> *</span><textarea id="f-msg" maxlength="4000" placeholder="مثال: محتاجين تيسير ورشة يوم واحد لـ٢٥ شاب عن التخطيط للمشاريع، في القاهرة، أول الشهر الجاي." data-i18n-ph="ph_msg" required></textarea></label>
 </div></div></div>
 <input id="f-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%);pointer-events:none">
 <div class="err" id="f-err" role="alert"></div>
@@ -1193,8 +1193,8 @@ addEventListener('keydown',e=>{if(!done&&e.key==='Escape')enter()});
 <div class="fb" id="fb"></div>
 <form class="fbform" id="fbform" novalidate>
 <h3><span data-i18n="fb_write">اكتب تعليقك</span></h3><p class="note2"><span data-i18n="fb_note">اشتغلت معايا في ورشة أو مشروع؟ اكتب رأيك هنا، وهينزل على الموقع بعد ما أراجعه.</span></p>
-<div class="fbgrid"><label><span data-i18n="f_name">اسمك</span><input id="c-name" autocomplete="name"></label><label><span data-i18n="c_where">اشتغلنا سوا في</span><input id="c-where" placeholder="مثال: معسكر IATS ٢٠٢٤" data-i18n-ph="ph_where"></label></div>
-<label><span data-i18n="c_text">تعليقك</span><textarea id="c-text" placeholder="اكتب تجربتك بكلامك..." data-i18n-ph="ph_text" required></textarea></label>
+<div class="fbgrid"><label><span data-i18n="f_name">اسمك</span><input id="c-name" maxlength="120" autocomplete="name"></label><label><span data-i18n="c_where">اشتغلنا سوا في</span><input id="c-where" maxlength="200" placeholder="مثال: معسكر IATS ٢٠٢٤" data-i18n-ph="ph_where"></label></div>
+<label><span data-i18n="c_text">تعليقك</span><textarea id="c-text" maxlength="3000" placeholder="اكتب تجربتك بكلامك..." data-i18n-ph="ph_text" required></textarea></label>
 <label class="chk"><input type="checkbox" id="c-ok" checked> <span data-i18n="c_ok">موافق ينتشر تعليقي باسمي على الموقع</span></label>
 <input id="c-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%);pointer-events:none">
 <div class="err" id="c-err" role="alert"></div>
@@ -1400,10 +1400,12 @@ let PRESS=null;
 const pressHTML=()=>{const q=LZQ.q[LI[LANG]];return `<figure class="lzq"><img src="${(LOGOS.lazord||{}).u||''}" alt="Lazord Foundation"><blockquote>${esc(q)}</blockquote><figcaption><b>${t('lz_src')}</b>${LANG!=='en'?` <span class="tr">(${t('translated')})</span>`:''}</figcaption><a class="btn sm ghost" href="${PRESS?esc(PRESS.u):LZQ.u}" target="_blank" rel="noopener">${PRESS&&PRESS.t?esc(PRESS.t):t('lz_more')}</a></figure>`};
 const tl=(a)=>a.map(x=>`<div class="item"><span class="dot" style="background:${x.c}">${ic(x.k)}</span><div><b>${tx(x,'t')}</b><div class="when">${nums(tx(x,'w'))}</div><p>${tx(x,'p')}</p></div></div>`).join('');
 const lcards=(a,pre,lbl)=>a.map(x=>`<a class="lc" href="${mt(pre+(LANG==='ar'?x.raw:tx(x,'t')))}"><span class="ch">${tx(x,'ch')}</span><b>${tx(x,'t')}</b><span class="p">${tx(x,'p')}</span><span class="go">${lbl} ${LANG==='ar'?'←':'→'}</span></a>`).join('');
+// كل جزء بيترسم لوحده: لو جزء فيه مشكلة، الباقي يكمّل
+const safe=(f)=>{try{f()}catch(_){}};
 function renderAll(){
- renderWork();renderFacil();renderBoard();renderRecos();
- $('press').hidden=false;$('pressbox').innerHTML=pressHTML();$('fbfeat').innerHTML=pressHTML();
- renderL3();updTix();$('ccbtn').dataset.msg=t('cc_msg');
+ [renderWork,renderFacil,renderBoard,renderRecos].forEach(safe);
+ safe(()=>{$('press').hidden=false;$('pressbox').innerHTML=pressHTML();$('fbfeat').innerHTML=pressHTML()});
+ safe(renderL3);safe(updTix);$('ccbtn').dataset.msg=t('cc_msg');
  const cur=(document.querySelector('[name=svc]:checked')||{}).dataset;const ci=cur&&cur.i?+cur.i:0;
  $('svcpick').innerHTML=services.map((s,i)=>`<label class="svc"><input type="radio" name="svc" value="${s.t}" data-i="${i}" ${i===ci?'checked':''}><span class="svc-ic" style="background:${s.c}">${ic(s.k)}</span><b>${tx(s,'t')}</b></label>`).join('');
  $('gave').innerHTML=tl(gave);$('took').innerHTML=tl(took.concat(TOTI));
@@ -1438,7 +1440,7 @@ function l3card(){const s=services[L3];if(!s)return;const c=$('l3card');c.style.
  if(L3pain>=0)showFix();
  c.style.animation='none';void c.offsetWidth;c.style.animation='';}
 function showFix(){const pn=(PAINS[L3]||[])[L3pain];if(!pn)return;const L=LI[LANG];
- $('l3fix').innerHTML=`<div class="l3fix"><span>✅ ${pn[1][L]}</span><button type="button" class="btn sm" data-req="${L3+1}" data-msg="${esc(pn[0][L]+' — '+tx(services[L3],'t'))}">${t('st_fix')} ${LANG==='ar'?'←':'→'}</button></div>`;
+ $('l3fix').innerHTML=`<div class="l3fix"><span>✅ ${pn[1][L]}</span><button type="button" class="btn sm" data-req="${L3+1}" data-msg="${esc(pn[0][L]+' — '+tx(services[L3]||{},'t'))}">${t('st_fix')} ${LANG==='ar'?'←':'→'}</button></div>`;
  document.querySelectorAll('[data-pain]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.pain===L3pain))}
 $('l3card').addEventListener('click',e=>{const b=e.target.closest('[data-pain]');if(!b)return;L3pain=+b.dataset.pain;showFix()});
 function l3move(anim){const n=services.length,tr=$('l3train'),p0=50/n,p1=(L3+.5)/n*100;
@@ -1533,9 +1535,9 @@ window.radioStop=radioStop;
 // ===== v11: لوحة الرحلات =====
 const BOARD=[[["بخطط", "I plan", "Je planifie"], ["لمشروعك من الفكرة للتسليم", "your project, from idea to delivery", "ton projet, de l'idée à la livraison"], 0], [["بدرّب", "I train", "Je forme"], ["فريقك بالتجربة مش بالمحاضرة", "your team by doing, not lecturing", "ton équipe par la pratique, pas par le cours"], 4], [["بجمّع", "I gather", "Je rassemble"], ["الناس حوالين فكرة واحدة", "people around one idea", "les gens autour d'une idée"], 2], [["بحمّس", "I fire up", "Je motive"], ["الشباب يبدأوا ويكمّلوا", "young people to start and keep going", "les jeunes à se lancer et continuer"], 4], [["بكتب", "I write", "J'écris"], ["محتوى يتفهم من أول مرة", "content people get the first time", "du contenu qu'on comprend du premier coup"], 1], [["بطبّق", "I apply", "J'applique"], ["الخطة على الأرض وأتابعها", "the plan on the ground and follow it", "le plan sur le terrain, avec suivi"], 3]];let BI=0,BT=null;
 function renderBoard(){const L=LI[LANG],k=innerWidth<640?2:3;
- $('idrows').innerHTML=Array.from({length:k},(_,r)=>{const b=BOARD[(BI+r)%BOARD.length];const s=services[b[2]]||{};return `<button type="button" class="idrow flip" data-st="${b[2]}" onclick="location.hash='services'"><span class="v">${b[0][L]}</span><span class="o">${b[1][L]}</span><span class="pl">${t('id_col2')} ${dn(b[2]+1)} · ${tx(s,'s')||''}</span></button>`}).join('');
+ $('idrows').innerHTML=Array.from({length:k},(_,r)=>{const b=BOARD[(BI+r)%BOARD.length];const s=services[b[2]]||{};return `<button type="button" class="idrow flip" data-st="${b[2]}"><span class="v">${b[0][L]}</span><span class="o">${b[1][L]}</span><span class="pl">${t('id_col2')} ${dn(b[2]+1)} · ${tx(s,'s')||''}</span></button>`}).join('');
  clearInterval(BT);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)BT=setInterval(()=>{BI=(BI+1)%BOARD.length;renderBoardRows()},3200)}
-function renderBoardRows(){const L=LI[LANG],k=innerWidth<640?2:3;$('idrows').innerHTML=Array.from({length:k},(_,r)=>{const b=BOARD[(BI+r)%BOARD.length];const s=services[b[2]]||{};return `<button type="button" class="idrow flip" data-st="${b[2]}" onclick="location.hash='services'"><span class="v">${b[0][L]}</span><span class="o">${b[1][L]}</span><span class="pl">${t('id_col2')} ${dn(b[2]+1)} · ${tx(s,'s')||''}</span></button>`}).join('')}
+function renderBoardRows(){const L=LI[LANG],k=innerWidth<640?2:3;$('idrows').innerHTML=Array.from({length:k},(_,r)=>{const b=BOARD[(BI+r)%BOARD.length];const s=services[b[2]]||{};return `<button type="button" class="idrow flip" data-st="${b[2]}"><span class="v">${b[0][L]}</span><span class="o">${b[1][L]}</span><span class="pl">${t('id_col2')} ${dn(b[2]+1)} · ${tx(s,'s')||''}</span></button>`}).join('')}
 // ===== v11: عدّاد الأرقام =====
 function countUp(){const els=[...document.querySelectorAll('#sband b[data-n]')];if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  const io=new IntersectionObserver(es=>{for(const x of es){if(!x.isIntersecting)continue;io.unobserve(x.target);const el=x.target,raw=el.dataset.n,m=raw.match(/^(\+?)(\d+)$/);if(!m)continue;const end=+m[2],t0=performance.now();
@@ -1560,10 +1562,11 @@ function span(w){const s=String(w.y||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧
  const e=isN?{y:now.getFullYear(),m:now.getMonth()}:b;if(a.y==null)a.y=e.y;if(a.m==null)a.m=0;if(e.y==null)e.y=a.y;if(e.m==null)e.m=11;
  return [a.y+a.m/12,e.y+(e.m+1)/12,isN]}
 const CAT={'Jeel':'pm','RAJUL':'pm','Selah ElTelmeez':'pm','Safe Egypt':'pm','Aspire Training Solutions':'fac','CILAS':'pm','Cairo Institute of Liberal Arts and Sciences':'pm','Yo7ka Anna':'pm fac','Lazord Foundation':'learn','Makouk':'learn','Educate Me Foundation':'pm','Education Square':'pm'};
-const wdur=(w)=>{const s=span(w);const m=Math.max(1,Math.round((s[1]-s[0])*12));const y=Math.floor(m/12),r=m%12,h=r>=6,L=LI[LANG];
+const dur=(s)=>{const m=Math.max(1,Math.round((s[1]-s[0])*12));const y=Math.floor(m/12),r=m%12,h=r>=6,L=LI[LANG];
   if(L===0){if(y)return (y===1?'سنة':y===2?'سنتين':`${nums(y)} ${y<=10?'سنين':'سنة'}`)+(h?' ونص':'');return r===1?'شهر':r===2?'شهرين':`${nums(r)} ${r<=10?'شهور':'شهر'}`}
   if(L===1){if(y)return `${y}${h?'.5':''} yr${y>1||h?'s':''}`;return `${r} mo`}
   if(y)return `${y}${h?',5':''} an${y>1||h?'s':''}`;return `${r} mois`};
+const wdur=(w)=>dur(span(w));
 const catOf=w=>CAT[w.e]||CAT[tx(w,'t')]||'pm';
 let WKF='all',JSEL=0;
 function renderGantt(){const L=LI[LANG];
@@ -1572,10 +1575,6 @@ function renderGantt(){const L=LI[LANG];
  let yrs='';for(let y=y0;y<y1;y++)yrs+=`<span style="inset-inline-start:${X(y)}%;width:${X(y+1)-X(y)}%;text-align:center">${dn(y)}</span>`;
  const nowX=X(new Date().getFullYear()+new Date().getMonth()/12+.04);
  const rows=work.map((w,i)=>({w,i,s:sp[i],c:catOf(w)})).filter(r=>WKF==='all'||r.c.split(' ').includes(WKF));
- const dur=(s)=>{const m=Math.max(1,Math.round((s[1]-s[0])*12));const y=Math.floor(m/12),r=m%12,h=r>=6,L=LI[LANG];
-  if(L===0){if(y)return (y===1?'سنة':y===2?'سنتين':`${nums(y)} ${y<=10?'سنين':'سنة'}`)+(h?' ونص':'');return r===1?'شهر':r===2?'شهرين':`${nums(r)} ${r<=10?'شهور':'شهر'}`}
-  if(L===1){if(y)return `${y}${h?'.5':''} yr${y>1||h?'s':''}`;return `${r} mo`}
-  if(y)return `${y}${h?',5':''} an${y>1||h?'s':''}`;return `${r} mois`};
  let bands='';for(let y=y0;y<y1;y++)bands+=`<i class="${(y-y0)%2?'odd':''}" style="inset-inline-start:${X(y)}%;width:${X(y+1)-X(y)}%"></i>`;
  $('gantt').innerHTML=`<div class="gyears"><span></span><div class="gt">${yrs}</div></div>`+rows.map(({w,i,s,c})=>{const x0=X(s[0]),wd=Math.max(2.5,X(s[1])-X(s[0]));return `<button type="button" class="grow${i===JSEL?' sel':''}" data-j="${i}" aria-pressed="${i===JSEL}"><span class="gl">${tlogo(w)}<span class="gn"><b>${tx(w,'t')}</b><small>${tx(w,'r')}</small></span></span><span class="gt"><span class="gband">${bands}</span><i class="gb ${c.split(' ')[0]}${s[2]?' now':''}${wd<12?' thin':''}" style="inset-inline-start:${x0}%;width:${wd}%"><em>${s[2]?'● ':''}${dur(s)}</em></i><span class="gyr">${tx(w,'y')} · ${dur(s)}</span></span></button>`}).join('');
  if(!rows.some(r=>r.i===JSEL)&&rows.length)JSEL=rows[0].i;jobDetail()}
@@ -1599,7 +1598,7 @@ const gcOK=()=>!gcSkip&&window.goatcounter&&typeof goatcounter.count==='function
 const gcQ=[];const gcE=(n)=>{const f=()=>goatcounter.count({path:n,title:n,event:true});if(gcOK())try{f()}catch(_){}else gcQ.push(f)};
 const gcView=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';const pg=(typeof PMAP!=='undefined'&&PMAP[h])||'home';const f=()=>goatcounter.count({path:'/'+pg,title:pg});if(gcOK())try{f()}catch(_){}else gcQ.push(f)};
 {let n=0;const w=setInterval(()=>{if(gcOK()){clearInterval(w);while(gcQ.length)try{gcQ.shift()()}catch(_){}}else if(++n>40)clearInterval(w)},500)}
-{let lastPg='';const v=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';const pg=(typeof PMAP!=='undefined'&&PMAP[h])||'home';if(pg!==lastPg){lastPg=pg;gcView()}};addEventListener('hashchange',v);setTimeout(v,300);}
+{let lastPg='';const v=()=>{const h=decodeURIComponent(location.hash.slice(1))||'home';if(!window.siteReady)return;const pg=PMAP[h]||'home';if(pg!==lastPg){lastPg=pg;gcView()}};addEventListener('hashchange',v);setTimeout(v,300);}
 document.addEventListener('click',e=>{const T=e.target;const m=[
  ['.l3s',x=>'station-'+(+x.dataset.i+1)],['#l3ride',()=>'ride-whole-line'],['[data-pain]',()=>'station-problem'],
  ['#gstart,.pin:not(.tea)',()=>'game-open'],['#gtea,#kio',()=>'tea-open'],['[data-tea]',x=>'tea-'+x.dataset.tea],['#radbtn',()=>'radio'],
@@ -1627,20 +1626,22 @@ const okIcon=(k)=>I[k]?k:'';
 const tags=(s)=>String(s||'').split(/[،,]/).map(x=>x.trim()).filter(Boolean).map(esc);
 const tr=(r,map)=>{const o={};for(const L of ['EN','FR']){const x={};for(const f in map){const [col,fn]=map[f];const v=r[col+' '+L];if(v)x[f]=fn(v)}o[L.toLowerCase()]=x}return o};
 function applyData(D){
- const S=D.settings||{};
- if(S['الإيميل']&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(S['الإيميل']))MAIL=S['الإيميل'];
+ const S={};for(const [k,v] of Object.entries(D.settings||{}))if(v!=null&&typeof v!=='object')S[k]=String(v);
+ for(const k of ['work','services','trainings','learn','comments'])D[k]=Array.isArray(D[k])?D[k].filter(r=>r&&typeof r==='object'):[];
+ if(S['الإيميل']&&/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(S['الإيميل']))MAIL=S['الإيميل'];
  for(const [k,key] of [['الشعار الصغير','tag'],['النبذة','lead']]){if(S[k])UI[key][0]=S[k];if(S[k+' EN'])UI[key][1]=S[k+' EN'];if(S[k+' FR'])UI[key][2]=S[k+' FR']}
  const li=S['لينكد إن'];if(li&&/^https:\/\//.test(li))document.querySelectorAll('a[href*="linkedin.com"]').forEach(a=>a.href=li);
  const wa=String(S['واتساب']||'').replace(/\D/g,'');
  if(wa.length>=8){WA=wa;$('wa').hidden=false;$('ct-wa').hidden=false}
- if(Array.isArray(D.work)&&D.work.length)work=D.work.filter(r=>r['الجهة']).map((r,i)=>({t:esc(r['الجهة']),e:esc(r['الاسم بالإنجليزي']),r:esc(r['الدور']),y:esc(r['الفترة']),p:esc(r['المكان']),d:lines(r['المهام (سطر لكل مهمة)']),tags:tags(r['الوسوم (افصل بفاصلة)']),img:safeUrl(r['رابط اللوجو'])||(logoFor(r['الاسم بالإنجليزي'])||{}).u||'',bg:safeUrl(r['رابط اللوجو'])?'#fff':(logoFor(r['الاسم بالإنجليزي'])||{}).bg,k:okIcon(r['الأيقونة'])||'star',c:/^#[0-9a-f]{3,8}$/i.test(r['اللون'])?r['اللون']:PAL[i%5],i18n:tr(r,{t:['الجهة',esc],r:['الدور',esc],y:['الفترة',esc],p:['المكان',esc],d:['المهام (سطر لكل مهمة)',lines],tags:['الوسوم (افصل بفاصلة)',tags]})}));
- if(Array.isArray(D.services)&&D.services.length)services=D.services.filter(r=>r['الخدمة']).map((r,i)=>({t:esc(r['الخدمة']),p:esc(r['الوصف']),l:lines(r['النقاط (سطر لكل نقطة)']),k:okIcon(r['الأيقونة'])||'compass',s:esc(r['المحطة']||''),ex:esc(r['مثال من شغلي']||''),c:SVCC[i%5],i18n:tr(r,{s:['المحطة',esc],t:['الخدمة',esc],p:['الوصف',esc],l:['النقاط (سطر لكل نقطة)',lines],ex:['مثال من شغلي',esc]})}));
- if(Array.isArray(D.trainings)&&D.trainings.length){const m=(r,i)=>({t:esc(r['العنوان']),w:esc(r['الفترة']),p:esc(r['التفاصيل']),k:okIcon(r['الأيقونة'])||'star',c:PAL[i%5],i18n:tr(r,{t:['العنوان',esc],w:['الفترة',esc],p:['التفاصيل',esc]})});
+ if(D.work.some(r=>r['الجهة']))work=D.work.filter(r=>r['الجهة']).map((r,i)=>({t:esc(r['الجهة']),e:esc(r['الاسم بالإنجليزي']),r:esc(r['الدور']),y:esc(r['الفترة']),p:esc(r['المكان']),d:lines(r['المهام (سطر لكل مهمة)']),tags:tags(r['الوسوم (افصل بفاصلة)']),img:safeUrl(r['رابط اللوجو'])||(logoFor(r['الاسم بالإنجليزي'])||{}).u||'',bg:safeUrl(r['رابط اللوجو'])?'#fff':(logoFor(r['الاسم بالإنجليزي'])||{}).bg,k:okIcon(r['الأيقونة'])||'star',c:/^#[0-9a-f]{3,8}$/i.test(r['اللون'])?r['اللون']:PAL[i%5],i18n:tr(r,{t:['الجهة',esc],r:['الدور',esc],y:['الفترة',esc],p:['المكان',esc],d:['المهام (سطر لكل مهمة)',lines],tags:['الوسوم (افصل بفاصلة)',tags]})}));
+ if(D.services.some(r=>r['الخدمة']))services=D.services.filter(r=>r['الخدمة']).map((r,i)=>({t:esc(r['الخدمة']),p:esc(r['الوصف']),l:lines(r['النقاط (سطر لكل نقطة)']),k:okIcon(r['الأيقونة'])||'compass',s:esc(r['المحطة']||''),ex:esc(r['مثال من شغلي']||''),c:SVCC[i%5],i18n:tr(r,{s:['المحطة',esc],t:['الخدمة',esc],p:['الوصف',esc],l:['النقاط (سطر لكل نقطة)',lines],ex:['مثال من شغلي',esc]})}));
+ if(D.trainings.some(r=>r['العنوان'])){const m=(r,i)=>({t:esc(r['العنوان']),w:esc(r['الفترة']),p:esc(r['التفاصيل']),k:okIcon(r['الأيقونة'])||'star',c:PAL[i%5],i18n:tr(r,{t:['العنوان',esc],w:['الفترة',esc],p:['التفاصيل',esc]})});
   gave=D.trainings.filter(r=>r['النوع']==='قدّمتها'&&r['العنوان']).map(m);took=D.trainings.filter(r=>r['النوع']!=='قدّمتها'&&r['العنوان']).map(m)}
- if(Array.isArray(D.learn)&&D.learn.length){const m=r=>({ch:esc(r['التصنيف']||'فرصة'),t:esc(r['العنوان']),raw:r['العنوان'],p:esc(r['الوصف']),i18n:tr(r,{ch:['التصنيف',esc],t:['العنوان',esc],p:['الوصف',esc]})});
+ if(D.learn.some(r=>r['العنوان'])){const m=r=>({ch:esc(r['التصنيف']||'فرصة'),t:esc(r['العنوان']),raw:r['العنوان'],p:esc(r['الوصف']),i18n:tr(r,{ch:['التصنيف',esc],t:['العنوان',esc],p:['الوصف',esc]})});
   seek=D.learn.filter(r=>r['النوع']==='أتعلّم'&&r['العنوان']).map(m);give=D.learn.filter(r=>r['النوع']==='أعلّم'&&r['العنوان']).map(m)}
  {const u=S['كتبوا عني (رابط)'];if(u&&/^https:\/\//.test(u))PRESS={u,t:S['كتبوا عني (العنوان)']||''}}
- if(Array.isArray(D.comments))feedback=D.comments.filter(c=>c.text).map(c=>({q:esc(c.text),n:esc(c.name),r:esc(c.where)}));
+ feedback=D.comments.filter(c=>c.text).map(c=>({q:esc(c.text),n:esc(c.name),r:esc(c.where)}));
+ if(L3>=services.length)L3=0;
  applyLang(LANG);
 }
 if(SCRIPT_URL&&/^https:\/\/script\.google\.com\//.test(SCRIPT_URL)){
@@ -1648,8 +1649,9 @@ if(SCRIPT_URL&&/^https:\/\/script\.google\.com\//.test(SCRIPT_URL)){
 }
 const post=async(obj)=>{
  if(!SCRIPT_URL)throw new Error('no server');
- const r=await fetch(SCRIPT_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(obj)});
- const j=await r.json();if(!j.ok)throw new Error(j.error||'failed');gcE((obj.type||'form')+'-sent');
+ const ac=new AbortController(),to=setTimeout(()=>ac.abort(),30000);
+ const r=await fetch(SCRIPT_URL,{method:'POST',signal:ac.signal,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(obj)});
+ const j=await r.json();clearTimeout(to);if(!j.ok)throw new Error(j.error||'failed');gcE((obj.type||'form')+'-sent');
 };
 const dlg=$('dlg');
 const open=(d)=>{if(d.showModal)d.showModal();else d.setAttribute('open','')};
@@ -1673,7 +1675,8 @@ function route(){
  const el=h&&h!=='home'?$(h):null;
  requestAnimationFrame(()=>{if(el&&first&&el!==first)el.scrollIntoView();else scrollTo(0,0)});
 }
-addEventListener('hashchange',route);route();
+document.addEventListener('click',e=>{if(e.target.closest('.idrow'))location.hash='services'},true);
+addEventListener('hashchange',route);route();window.siteReady=true;
 const fab=document.querySelector('.fabs');
 const fio=new IntersectionObserver(es=>{for(const x of es)fab.classList.toggle('hide',x.isIntersecting)},{threshold:.15});fio.observe($('request'));
 let lastMsg='';
@@ -1779,7 +1782,17 @@ for(let i=0;i<38;i++){const t=(i+.5)/38;const x=(1-t)*(1-t)*240+2*t*(1-t)*720+t*
 $('flags').innerHTML=fl;
 }
 </script>
+<script>
+// خطة بديلة: لو الكود الأساسي وقف لأي سبب، الصفحات والفورم يفضلوا شغالين
+if(!window.siteReady){
+ const M={request:'req',feedback:'req',trainings:'train',coaching:'train',flogsec:'train',press:'workp',about:'workp',work:'workp',journey:'workp',learn:'learnp',contact:'learnp'};
+ const go=()=>{const h=location.hash.slice(1),pg=M[h]||'home';document.querySelectorAll('main[data-page]').forEach(m=>{m.hidden=m.dataset.page!==pg});const el=document.getElementById(h);if(el)el.scrollIntoView();else scrollTo(0,0)};
+ addEventListener('hashchange',go);go();
+ for(const [id,sub,ids] of [['reqform','طلب خدمة',['f-name','f-contact','f-org','f-date','f-msg']],['fbform','تعليق على الموقع',['c-name','c-where','c-text']]]){const f=document.getElementById(id);if(f)f.addEventListener('submit',e=>{e.preventDefault();
+  location.href='mailto:aataher2@gmail.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(ids.map(i=>document.getElementById(i).value.trim()).filter(Boolean).join('\n'))})}
+}
+</script>
 <script>window.goatcounter={no_onload:true};</script>
-<script data-goatcounter="https://ahmedadeltaherr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://ahmedadeltaherr.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" crossorigin="anonymous" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"></script>
 </body>
 </html>
