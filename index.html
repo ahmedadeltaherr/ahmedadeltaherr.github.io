@@ -215,7 +215,7 @@ html[dir=ltr] .item .when{direction:ltr}
 .scf{display:none}html.ny .scf{display:block;position:absolute;overflow:visible;pointer-events:none}
 .brand .mk{position:relative}.brand .mk svg.scf{inset:0;width:100%;height:100%}
 .me-st svg.scf{left:33.4%;top:15.6%;width:33%;height:33%}
-.sctail{transform-origin:98px 48px;animation:sctail 2.6s ease-in-out infinite alternate}@keyframes sctail{from{transform:rotate(4deg)}to{transform:rotate(-5deg)}}
+.sctail{transform-origin:94px 106px;animation:sctail 2.6s ease-in-out infinite alternate}@keyframes sctail{from{transform:rotate(4deg)}to{transform:rotate(-5deg)}}
 @media(prefers-reduced-motion:reduce){.klid,.flame,.wash,.ctail,.ceye,.sctail{animation:none}}
 .steam circle:nth-child(2){animation-delay:.9s}.steam circle:nth-child(3){animation-delay:1.7s}
 @keyframes steam{0%{transform:translate(0,0) scale(.6);opacity:0}15%{opacity:.85}100%{transform:translate(-14px,-44px) scale(2.4);opacity:0}}
@@ -734,9 +734,9 @@ html.cc-nofree .cct{grid-template-columns:minmax(0,1fr)}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <symbol id="scarf" viewBox="-19 -19 138 138" overflow="visible">
-<g class="sctail"><path d="M88 46H109L114 104Q102 109 90 104Z" fill="#a01f18"/><path d="M89 68H111L111.800 77H89.300ZM89.700 87H112.600L113.300 95H90Z" fill="#f2b632"/><path d="M92 104v13M98 106v13M105 106v13M111 104v13" stroke="#f2b632" stroke-width="3.800" stroke-linecap="round"/></g>
-<path d="M-25 26Q50 46 125 26Q128 36 124 45Q50 63-24 45Q-28 36-25 26Z" fill="#c42a21"/><path d="M-26 33.500Q50 52.500 126 33.500L125.500 39Q50 58-25.500 39Z" fill="#f2b632"/>
-<path d="M86 34Q98 29 111 33Q116 43 110 53Q99 58 88 54Q82 44 86 34Z" fill="#d6362c" stroke="#7d1711" stroke-opacity=".45" stroke-width="2"/><path d="M93 37Q90 45 94 52M104 36Q107 44 103 52" stroke="#7d1711" stroke-opacity=".45" stroke-width="2.500" fill="none"/></symbol>
+<g class="sctail"><path d="M84 106H102L105 138Q95 142 86 138Z" fill="#a01f18"/><path d="M85.500 121H103.500L104.200 128H85.800Z" fill="#f2b632"/><path d="M88 138v7M95 140v7M102 138v7" stroke="#f2b632" stroke-width="4" stroke-linecap="round"/></g>
+<path d="M-23 91Q50 107 123 91Q126 100 121 107Q50 123-21 107Q-26 100-23 91Z" fill="#c42a21"/><path d="M-23.500 97Q50 113 123.500 97L123 101.500Q50 117.500-23 101.500Z" fill="#f2b632"/>
+<path d="M83 95Q94 91 105 94Q110 102 104 111Q94 115 85 112Q79 104 83 95Z" fill="#d6362c" stroke="#7d1711" stroke-opacity=".45" stroke-width="2"/><path d="M90 97Q87 104 91 110M99 96Q102 103 98 110" stroke="#7d1711" stroke-opacity=".45" stroke-width="2.500" fill="none"/></symbol>
 <symbol id="mk" viewBox="0 0 100 100"><path d="M8 42 46 50V88L8 80Z" fill="#fff8ec"/><path d="M54 50 92 42V80L54 88Z" fill="#fff8ec"/>
 <path d="M50 44 59 60 50 94 41 60Z" fill="#14304d"/><circle cx="50" cy="62" r="3" fill="#fff8ec"/><path d="M50 66V86" stroke="#fff8ec" stroke-width="2.4" stroke-linecap="round"/>
 <g fill="none" stroke="#14304d" stroke-width="6.5" stroke-linecap="round"><circle cx="33" cy="22" r="11.5"/><circle cx="67" cy="22" r="11.5"/><path d="M44.5 20Q50 14 55.5 20"/></g></symbol>
@@ -786,7 +786,8 @@ html.cc-nofree .cct{grid-template-columns:minmax(0,1fr)}
 .ny #intro .pat{opacity:.035}.ny #intro .tg{display:none}
 .ny #intro .st{gap:14px;z-index:2;margin-bottom:15vh;width:100%}
 .ny #intro .tile::before{background:#2e8b87;box-shadow:0 0 0 3px #ffffff24,0 0 70px #ffd67355}
-.ny #intro .nmT{color:#fff8ec;font-size:clamp(18px,2.8vmin,24px);margin-top:12px;opacity:.9}
+.ny #intro .nmT{color:#fff8ec;font-size:clamp(20px,3vmin,28px);margin-top:28px}
+#intro .nyr{display:none}.ny #intro .nyr{display:block;margin:-10px 0 4px;padding:0 14px;text-align:center;color:#ffe7b0;font-weight:700;font-size:clamp(15px,2.3vmin,21px);line-height:1.4;opacity:0;transition:opacity .35s}.ny #intro.named .nyr{opacity:1}
 .ny #intro .skip,.ny #intro .lg{color:#fff8ec;z-index:3}.ny #intro .skip{opacity:.9}.ny #intro .lg span{color:#0b2036;opacity:.85}
 .ny #intro .lg button{color:#fff8ec;border-color:#fff8ec99;background:#0b203699}.ny #intro .lg button[aria-pressed=true]{background:#fff8ec;color:#0b2036}
 .ny #intro .nysnow{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
@@ -840,6 +841,7 @@ html.cc-nofree .cct{grid-template-columns:minmax(0,1fr)}
    <svg class="scf" viewBox="-19 -19 138 138" aria-hidden="true"><use href="#scarf" x="-19" y="-19" width="138" height="138"/></svg>
   </div>
   <p class="nmT" id="intro-nmT"></p>
+  <p class="nyr" id="nyr"></p>
   <p class="tg"><i>✦</i><span id="intro-tg"></span><i>✦</i></p>
   <div class="nyl"><p class="nyh" id="nyh"></p><div class="nyg"><span id="nyg"></span><div class="nyw" id="nyw"><b></b> <b></b> <b></b></div></div></div>
  </div>
@@ -856,12 +858,13 @@ const SL={ar:['مشروعك بيتجمّع هنا','من فكرة لنتيجة',
 en:['Where your project comes together','From idea to results','Your idea, my execution','Your project is in good hands','Plan it right, run it right'],
 fr:['C\u2019est ici que votre projet prend forme','De l\u2019id\u00e9e au r\u00e9sultat','Votre id\u00e9e, mon ex\u00e9cution','Votre projet est entre de bonnes mains','Bien planifi\u00e9, bien men\u00e9']};
 const NY=html.classList.contains('ny');
+const NR={ar:'إدارة مشاريع · تيسير · محتوى',en:'Project Management · Facilitation · Content',fr:'Gestion de projets · Facilitation · Contenu'};
 const NT={ar:['إيه ده؟! تلج في القاهرة؟','كل سنة وأنتم','طيبين','وشغالين','وشقانين'],en:['Wait\u2026 snow in Cairo?!','Happy New Year! Stay','well','working','and hustling'],fr:['Attendez\u2026 de la neige au Caire\u00a0?!','Bonne ann\u00e9e\u00a0! Restez','en forme','au travail','et \u00e0 fond']};
 let SI=0,Q=false;try{const r=localStorage.getItem('at_slogan');Q=r!==null;const k=parseInt(r,10);SI=isNaN(k)?0:(k+1)%5;localStorage.setItem('at_slogan',SI)}catch(_){SI=Math.floor(Math.random()*5)}
 if(Q)box.classList.add('quick');
 function paint(){const T=TT[L];box.dir=L==='ar'?'rtl':'ltr';box.lang=L;{const g=$('intro-tg');g.textContent='';SL[L][SI].split(' ').forEach((x,i)=>{const w=document.createElement('b');w.className='w';w.textContent=x;w.style.transitionDelay=(i*.09)+'s';g.appendChild(w);g.appendChild(document.createTextNode(' '))})}$('intro-skip').textContent=T.sk;$('intro-lgt').textContent=T.lg;
  $('intro-nmT').textContent=T.nm;
- if(NY){const N=NT[L];$('nyh').textContent=N[0];$('nyg').textContent=N[1];[...$('nyw').children].forEach((b,i)=>b.textContent=N[i+2])}
+ if(NY){const N=NT[L];$('nyr').textContent=NR[L];$('nyh').textContent=N[0];$('nyg').textContent=N[1];[...$('nyw').children].forEach((b,i)=>b.textContent=N[i+2])}
  box.querySelectorAll('.lg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L))}
 paint();
 $('intro-lg').addEventListener('click',e=>{e.stopPropagation();const b=e.target.closest('[data-l]');if(!b||done)return;L=b.dataset.l;paint();
@@ -871,13 +874,13 @@ const cols=['var(--r)','var(--g)','var(--t)','var(--n)'];const tile=$('intro-til
 for(let i=0;i<(Q?0:10);i++){const b=document.createElement('span');b.className='bit';const a=i/10*6.283+.3,d=170+(i%3)*45;
  b.style.cssText='background:'+cols[i%4]+';--x:'+Math.round(Math.cos(a)*d)+'px;--y:'+Math.round(Math.sin(a)*d)+'px;animation-delay:'+(i*.05).toFixed(2)+'s'+(i%2?';border-radius:50%':'');tile.appendChild(b)}
 let done=false;const tm=[];const at=(t,f)=>tm.push(setTimeout(f,RM?Math.min(t,300):t));
-const K=Q?[0,80,120,200,1350]:[1500,1700,1900,2150,4100];
+const K=Q?[0,80,120,200,1350]:NY?[1300,800,1900,2150,4100]:[1500,1700,1900,2150,4100];
 if(!Q)at(K[0],()=>box.classList.add('snap'));
 at(K[1],()=>box.classList.add('named'));
 at(K[2],()=>box.classList.add('tagon'));
 at(K[3],()=>box.classList.add('tidy'));
 // رأس السنة: هوك التلج الأول، وبعده التهنئة كلمة كلمة. الزيارات اللي بعد كده تدخل على التهنئة على طول
-const NK=Q?[60,250,600,950,3000]:[1900,2350,2950,3600,6200];
+const NK=Q?[60,250,600,950,3000]:[1350,1650,2050,2450,4500];
 if(NY)[0,1,2,3].forEach(i=>at(NK[i],()=>{for(let j=0;j<=i;j++)box.classList.add('g'+j)}));
 let exitT=setTimeout(enter,NY?(RM?3500:NK[4]):RM?1500:K[4]);
 if(NY){const c=$('nysnow'),x=c.getContext('2d');let W=0,H=0,F=[],pt=0;const D=Math.min(2,devicePixelRatio||1);
